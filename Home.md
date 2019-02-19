@@ -1,1 +1,1 @@
-Welcome to the PokeKeys-public wiki!
+Welcome to the PokéKeys wiki!
