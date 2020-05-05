@@ -19,7 +19,9 @@
     var attack: Int { get }
     var defense: Int { get }
     var stamina: Int { get }
+    var greatIndex: Int { get }
     var greatRanking: Double { get }
+    var ultraIndex: Int { get }
     var ultraRanking: Double { get }
 }
 ```
